@@ -47,4 +47,4 @@ Aaliya Abdul Jaleel
 BTech Computer Science and Engineering Student
 ## 📸 Project Preview
 
-![Password Security Analyzer](screenshot.png)
+![Password Security Analyzer](Screenshot.png)
