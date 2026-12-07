@@ -45,3 +45,6 @@ The objective of this project is to demonstrate basic password security analysis
 👩‍💻 Developed By
 Aaliya Abdul Jaleel
 BTech Computer Science and Engineering Student
+## 📸 Project Preview
+
+![Password Security Analyzer](screenshot.png)
